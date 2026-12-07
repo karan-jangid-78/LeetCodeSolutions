@@ -31,6 +31,7 @@
 | [0239-sliding-window-maximum](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0312-burst-balloons/) | Hard |
 | [0322-coin-change](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0322-coin-change/) | Medium |
@@ -211,6 +212,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0155-min-stack/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0901-online-stock-span](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0901-online-stock-span/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
@@ -254,6 +256,7 @@
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0307-range-sum-query-mutable/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -363,4 +366,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1140-stone-game-ii](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/1140-stone-game-ii/) | Medium |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Sqrt Decomposition
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/karan-jangid-78/LeetCodeSolutions/tree/main/0307-range-sum-query-mutable/) | Medium |
 <!---LeetCode Topics End-->
